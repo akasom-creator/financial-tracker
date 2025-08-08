@@ -1,0 +1,34 @@
+{
+  "name": "financial-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend for Financial Tracker App using Node.js and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:css": "postcss backend/pages/styles.css -o backend/pages/output.css",
+    "dev": "nodemon backend/server.js"
+  },
+  "author": "Akachukwu Onyekesi",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "bcryptjs": "^2.4.3",
+    "chart.js": "^4.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.0",
+    "postcss-cli": "^11.0.1",
+    "react-chartjs-2": "^5.3.0",
+    "tailwindcss": "^4.1.11",
+    "postcss": "^8.4.38"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/axios": "^0.9.36",
+    "autoprefixer": "^10.4.21",
+    "nodemon": "^3.1.0",
+    "postcss": "^8.5.6"
+  }
+}
